@@ -22,20 +22,85 @@ Trong app ghi chú, người dùng ghi nhanh bằng chữ, ảnh chụp hoặc t
 
 ## 2. Problem Hypothesis Brief (kết quả Chặng 1)
 
-> Đi đủ chuỗi Solution → Evidence. Giả thuyết phải cụ thể và **có thể bị bác bỏ**. Pain không được chứa tên feature.
+> Chuỗi: **Solution → Change → Actor → Situation & Job → Pain → Evidence**. Mọi nội dung ở đây là hypothesis, chưa phải fact về user.
 
-| Bước | Nội dung |
-|---|---|
-| Solution (ý tưởng ban đầu) | |
-| Actor (ai cụ thể) | |
-| Situation (khi nào, ở đâu, trong hoàn cảnh nào) | |
-| Pain (khó khăn, không nhắc feature) | |
-| Current workaround (hiện họ đang xử lý ra sao) | |
-| Problem hypothesis (câu giả thuyết hoàn chỉnh) | |
-| JTBD hypothesis (Khi … tôi muốn … để …) | |
-| Evidence (dấu hiệu nào xác nhận / bác bỏ) | Xác nhận: … · Bác bỏ: … |
+### 2.1 Solution: gỡ solution khỏi hình thức cụ thể
+
+**Solution directive (nguyên văn):** Trong app ghi chú, người dùng ghi nhanh bằng chữ, ảnh chụp hoặc tin nhắn thoại. Mỗi tối, AI đọc các ghi chú mới trong ngày để tìm những câu có dạng việc cần làm, đoán hạn chót nếu ghi chú có nhắc ngày giờ, gom thành danh sách việc cần làm xếp theo hạn, và đặt nhắc việc cho từng mục.
+
+**Capability trung tính (không dùng tên feature / AI / giao diện):** …
+
+### 2.2 Change: chuỗi thay đổi được kỳ vọng
+
+Solution → … → … → Outcome
+
+1. …
+2. …
+3. …
+
+### 2.3 Actor
+
+| Actor | Họ đang làm gì? | Pain hoặc hậu quả có thể có | Họ hưởng lợi thế nào? |
+|---|---|---|---|
+| | | | |
+| | | | |
+
+**Actor nhóm chọn để điều tra trước:** …
+**Vì sao chọn nhánh này thay vì actor khác:** …
+
+### 2.4 Situation & Job
+
+Tình huống bắt đầu → User muốn hoàn thành việc gì → Hiện tại họ làm như thế nào → Điểm bắt đầu gặp vướng mắc
+
+**Situation & Job:** Khi [tình huống/trigger], [actor] đang cố [việc cần hoàn thành] bằng cách [cách họ đang làm hiện tại].
+…
+
+**JTBD Hypothesis:** Khi [situation], tôi muốn [progress], để có thể [desired outcome].
+…
+
+### 2.5 Pain: hai cách giải thích cạnh tranh
+
+> Pain là barrier + consequence, **không phải** sự vắng mặt của feature.
+
+**Pain Hypothesis A:** Khi [situation], [actor] gặp khó khăn trong việc [job] vì [barrier], dẫn đến [consequence].
+…
+
+**Pain Hypothesis B (cạnh tranh):** Khi [situation], [actor] gặp khó khăn trong việc [job] vì [barrier], dẫn đến [consequence].
+…
+
+**Giả thuyết chọn điều tra trước:** A / B · **Lý do:** …
+
+### 2.6 Evidence: điều cần tìm trước khi viết câu hỏi
+
+| Cần kiểm tra | Evidence làm nhóm tin hơn | Evidence làm nhóm nghi ngờ / bác bỏ |
+|---|---|---|
+| Situation có thật | | |
+| Pain có ý nghĩa | | |
+| Workaround tồn tại | | |
+| Consequence tồn tại | | |
+| Pattern có lặp | | |
+
+### 2.7 Chốt Problem Hypothesis
+
+**Problem Hypothesis mang sang Chặng 2:** …
+
+**Điều gì phải đúng để giả thuyết đứng vững:** …
+
+**Điều gì có thể khiến nhóm sửa hoặc bác bỏ giả thuyết:** …
 
 > Kết quả buổi này **chưa phải validated**: chỉ là vài cuộc phỏng vấn thực hành.
+
+### 2.8 Solution Parking Lot
+
+> Ít nhất 5 hướng, trong đó ít nhất 1 hướng **không dùng AI**. Không đem vào phỏng vấn. Là đầu vào cho lab ngày 19.
+
+| # | Hướng giải quyết có thể có | AI / Không AI |
+|---|---|---|
+| 1 | | |
+| 2 | | |
+| 3 | | |
+| 4 | | |
+| 5 | | |
 
 ## 3. Conversation Guide (phiên bản cuối, đã sửa sau phỏng vấn)
 
@@ -84,12 +149,6 @@ Trong app ghi chú, người dùng ghi nhanh bằng chữ, ảnh chụp hoặc t
 |---|---|---|---|
 | Đinh Hoàng Phong | Dựng khung repo và template trống (Claude Code) | Không tạo nội dung bài. | n/a |
 | | | | |
-
-## Phụ lục: Solution Parking Lot
-
-> Ý tưởng solution nảy ra trong lúc làm (không đem vào phỏng vấn). Là đầu vào cho lab ngày 19.
-
-- …
 
 ---
 
