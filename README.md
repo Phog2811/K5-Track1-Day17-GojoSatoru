@@ -19,8 +19,11 @@ Danh sách thành viên: xem [TEAM.md](TEAM.md). Interview Record của từng n
 | Situation (khi nào, ở đâu, trong hoàn cảnh nào) | |
 | Pain (khó khăn, không nhắc feature) | |
 | Current workaround (hiện họ đang xử lý ra sao) | |
-| Hypothesis (câu giả thuyết hoàn chỉnh) | |
+| Problem hypothesis (câu giả thuyết hoàn chỉnh) | |
+| JTBD hypothesis (Khi … tôi muốn … để …) | |
 | Evidence (dấu hiệu nào xác nhận / bác bỏ) | Xác nhận: … · Bác bỏ: … |
+
+> Kết quả buổi này **chưa phải validated**: chỉ là vài cuộc phỏng vấn thực hành.
 
 ## 3. Conversation Guide (phiên bản cuối, đã sửa sau phỏng vấn)
 
@@ -67,7 +70,14 @@ Danh sách thành viên: xem [TEAM.md](TEAM.md). Interview Record của từng n
 
 | Ai dùng | Dùng AI để làm gì | Điểm sai / hời hợt của AI | Nhóm đã tự sửa thế nào |
 |---|---|---|---|
+| Đinh Hoàng Phong | Dựng khung repo và template trống (Claude Code) | Không tạo nội dung bài. | n/a |
 | | | | |
+
+## Phụ lục: Solution Parking Lot
+
+> Ý tưởng solution nảy ra trong lúc làm (không đem vào phỏng vấn). Là đầu vào cho lab ngày 19.
+
+- …
 
 ---
 
