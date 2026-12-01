@@ -212,7 +212,7 @@ Tình huống bắt đầu: đang bận (học, họp, di chuyển) thì phát s
 | Interviewer | Phỏng vấn ai (người ngoài nhóm) |
 |---|---|
 | Đinh Hoàng Phong (04090) | Nguyễn Công Hoàn |
-| Trịnh Gia Huy (03924) | … |
+| Trịnh Gia Huy (03924) | Nguyễn Văn Tâm; 1 người không nêu tên |
 
 ## 4. Insight Summary
 
@@ -223,26 +223,40 @@ Tình huống bắt đầu: đang bận (học, họp, di chuyển) thì phát s
 | Thành viên | Người dùng đã nói hoặc làm gì? (nguyên văn) | Nhóm hiểu điều đó nghĩa là gì? | Với giả thuyết A: ủng hộ / bác bỏ / chưa rõ |
 |---|---|---|---|
 | Đinh Hoàng Phong (phỏng vấn Nguyễn Công Hoàn) | Sáng nay phải tìm lại các task mentor giao tuần trước để chia cho team: "mình đã phải lục cả Discord, Zalo [?]…", rồi tổng hợp vào một sheet theo dõi [?]. Về một task chưa xong: "Mình cứ ghi vội ở đấy thôi". | Việc cần làm nằm rải rác ở nhiều kênh chat của **nhóm** chứ không phải ghi chú cá nhân. User tự gom lại thủ công. Hạn đã biết trước nhờ lịch họp cố định. | **Ủng hộ một phần:** có lục nhiều chỗ, nhưng chưa thấy việc bị trôi hay trễ. Không có tín hiệu cho C (biết hạn mà vẫn bắt đầu muộn). |
-| Trịnh Gia Huy (phỏng vấn …) | … | … | … |
+| Trịnh Gia Huy (phỏng vấn Nguyễn Văn Tâm) | Ghi ở nhiều chỗ: "Mình take note ở lên giấy, mình có take note cả trên máy tính và cả trong Excel nữa". Ghi cả "những thứ mà mình được hướng dẫn giao cho làm". Tìm lại: "mình cũng mất khoảng 10-15 phút mình xem là mình lưu cái đấy ở đâu, cái ý tưởng đấy mình để ở đâu, phải đi tìm lại." | Ghi chú cá nhân rải rác ở nhiều chỗ thật, và tìm lại tốn thời gian. Nhưng thứ phải tìm là **ý tưởng**, không phải việc có hạn. Không có một lần cụ thể, không có việc nào bị trễ. | **Ủng hộ một phần:** có rải rác và có chi phí tìm lại, chưa thấy việc bị trôi. Có tín hiệu cho B (nhiều ghi chú là ý tưởng, thông tin hay). |
+| Trịnh Gia Huy (phỏng vấn 1 người không nêu tên) | Ghi một chỗ (app note điện thoại), "mỗi ngày mình để theo một trang note riêng", tự thấy "dễ theo dõi". Việc có giờ thì đặt vào ứng dụng lịch [?]: "Mình có track lại và nó cũng có thông báo cho mình luôn". Note họp thiếu, lệch: "mình và bạn mình note thì cũng có sự sai lệch khác nhau", "bạn mình cũng nhắc lại mình phải làm … [?] thiếu của mình". Daily stand up: "cũng có note lại nhưng mà … có một số hôm bị bỏ lỡ". | Việc có giờ đã nằm trong lịch nên không phải lục lại. Rắc rối user kể là **ghi thiếu, ghi lệch** lúc họp, phải nhờ bạn nhắc, không phải tìm lại. | **Làm yếu:** việc quan trọng đã nằm sẵn trong lịch. Ngoại lệ chưa rõ: daily stand up có hôm bị lỡ dù đã note. |
 
 ### 4.2 Đối chiếu với giả thuyết
 
-1. **Tình huống, hành vi, workaround nào lặp lại ở 2 người trở lên?** …
-2. **Giả thuyết nào có bằng chứng ủng hộ (gồm cả B, C)? Giả thuyết nào bị bác bỏ hoặc không ai nhắc tới?** …
-3. **Điều gì bất ngờ, nằm ngoài giả thuyết ban đầu?** …
-4. **Điều gì vẫn chỉ là giả định, cần hỏi thêm hoặc thử ở ngày 19?** …
+1. **Tình huống, hành vi, workaround nào lặp lại ở 2 người trở lên?**
+   - **Lưu ở nhiều chỗ, rồi tự lục lại bằng tay:** Hoàn (Discord, Zalo, rồi gom vào sheet) và Tâm (giấy, máy tính, Excel, mất 10–15 phút tìm lại).
+   - **Việc có hạn hoặc có giờ thường đã biết trước nhờ lịch:** Hoàn (lịch gặp mentor cố định thứ Tư, thứ Bảy [?]) và người 2 của Huy (đặt vào ứng dụng lịch, có thông báo trước).
+   - **Việc đến từ người khác qua họp, mentor, nhóm:** Hoàn (task mentor giao cho team), Tâm ("được hướng dẫn giao cho làm"), người 2 (họp, mentor [?], daily stand up).
+2. **Giả thuyết nào có bằng chứng ủng hộ (gồm cả B, C)? Giả thuyết nào bị bác bỏ hoặc không ai nhắc tới?**
+   - **A:** ủng hộ một phần ở 2/3 người (Hoàn, Tâm): có lục lại nhiều chỗ và tốn công. Bị làm yếu ở 1/3 (người 2): việc có giờ đã nằm trong lịch. Chưa ai kể một việc có hạn **bị trôi tới sát hạn hoặc quá hạn** vì không tìm thấy.
+   - **B:** có tín hiệu nhỏ: Tâm ghi cả ý tưởng và thông tin hay; người 2 ghi chủ yếu lời giảng viên để học. Một phần lớn ghi chú không phải việc cần làm.
+   - **C:** không ai nhắc tới. Không ai kể chuyện đã biết hạn mà vẫn bắt đầu muộn (nhưng nhóm cũng không hỏi câu Big 3 #2 ở cả 3 cuộc).
+3. **Điều gì bất ngờ, nằm ngoài giả thuyết ban đầu?**
+   - Chỗ rải rác của Hoàn là **kênh chat của nhóm**, không phải ghi chú cá nhân.
+   - Thứ Tâm phải tìm lại là **ý tưởng**, không phải việc có hạn.
+   - Người 2 không vướng ở khâu tìm lại mà ở khâu **ghi**: note họp bị thiếu, lệch so với bạn, dẫn tới làm thiếu, phải nhờ bạn nhắc.
+4. **Điều gì vẫn chỉ là giả định, cần hỏi thêm hoặc thử ở ngày 19?**
+   - Có lần nào một **việc có hạn** (không phải ý tưởng) bị trễ hay quên vì nằm rải rác không? Hậu quả cụ thể là gì?
+   - 10–15 phút tìm lại xảy ra bao lâu một lần? Có đáng để user đổi thói quen không?
+   - Việc bị trôi là vì không biết/quên (A) hay biết mà bắt đầu muộn (C)? Chưa hỏi được.
+   - Daily stand up "bị bỏ lỡ" là quên tham gia, quên nội dung hay quên việc phải làm sau đó?
 
 ### 4.3 Insight Summary
 
-- **Insight 1:** … — *Bằng chứng:* "…"
-- **Insight 2:** … — *Bằng chứng:* "…"
-- **Insight 3:** … — *Bằng chứng:* "…"
+- **Insight 1:** Người dùng có lưu việc và thông tin ở nhiều chỗ, và tìm lại là tốn công thật, nhưng thứ họ kể phải tìm lại thường là task nhóm hoặc ý tưởng, chưa phải việc cá nhân có hạn bị trôi. — *Bằng chứng:* "mình đã phải lục cả Discord, Zalo [?]…" (Hoàn); "mình cũng mất khoảng 10-15 phút mình xem là mình lưu cái đấy ở đâu, cái ý tưởng đấy mình để ở đâu" (Tâm)
+- **Insight 2:** Với việc có giờ hoặc có hạn rõ, người dùng đã có chỗ đáng tin (lịch cố định, ứng dụng lịch có thông báo), nên "đoán hạn và nhắc" có thể không chạm vào chỗ họ vướng. — *Bằng chứng:* "Mình có track lại và nó cũng có thông báo cho mình luôn" (người 2 của Huy); hạn build theo lịch gặp cố định thứ Tư, thứ Bảy [?] (Hoàn)
+- **Insight 3:** Một phần rắc rối nằm ở lúc ghi, không phải lúc tìm lại: ghi vội trong họp bị thiếu, lệch so với người khác, rồi phải dựa vào bạn nhắc. — *Bằng chứng:* "mình và bạn mình note thì cũng có sự sai lệch khác nhau", "bạn mình cũng nhắc lại mình phải làm … [?] thiếu của mình" (người 2 của Huy)
 
-**Giả thuyết A của nhóm:** được ủng hộ / bị bác bỏ / chưa đủ bằng chứng. **Lý do:** …
+**Giả thuyết A của nhóm:** chưa đủ bằng chứng. **Lý do:** có bằng chứng cho nửa đầu của A (ghi rải rác, phải lục lại, tốn 10–15 phút), nhưng chưa ai kể được một việc có hạn bị trôi tới sát hạn hoặc quá hạn vì lý do đó; một người đã đưa việc có giờ vào lịch và không vướng.
 
-**Ẩn số còn lại:** …
+**Ẩn số còn lại:** việc bị trôi có xảy ra thật không và hậu quả lớn cỡ nào; A hay C (cả 3 cuộc đều chưa hỏi thời điểm biết hạn so với lúc bắt đầu làm); "rải rác" là ở ghi chú cá nhân hay ở kênh chat nhóm, vì hai trường hợp này cần actor khác nhau.
 
-> Không kết luận "validated": nhóm mới có 2 cuộc phỏng vấn thực hành ngắn.
+> Không kết luận "validated": nhóm mới có 3 cuộc phỏng vấn thực hành ngắn (mỗi cuộc 2–4 phút).
 
 ## 5. Reflection
 
@@ -252,9 +266,9 @@ Tình huống bắt đầu: đang bận (học, họp, di chuyển) thì phát s
 3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?** Nếu phỏng vấn lại, mình sẽ hỏi lại Hoàn lâu hơn và thêm vài câu về thói quen ghi và tìm lại việc của Hoàn.
 
 ### Trịnh Gia Huy — 03924
-1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?** …
-2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?** …
-3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?** …
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?** Anh Tâm đúng là ghi rải rác (giấy, máy tính, Excel) và mất 10–15 phút để tìm lại, nhưng thứ anh tìm là ý tưởng chứ không phải việc có hạn. Người thứ hai lại thấy dễ theo dõi vì ghi theo trang từng ngày và đưa việc có giờ vào lịch; cái bạn ấy vướng là ghi thiếu, ghi lệch trong họp. Vì vậy giả thuyết A của nhóm mới đúng một nửa: có rải rác và có tốn công tìm, nhưng mình chưa nghe được việc nào bị trôi vì chuyện đó.
+2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?** Câu hỏi anh Tâm "có lần nào… đã note nhưng mà khó track" giúp ra được con số 10–15 phút. Chỗ làm chưa tốt: mình mở đầu bằng "đề tài Take note AI", tức là đã lộ solution; chỉ xin phép phỏng vấn mà quên xin phép ghi âm trong bản ghi; không dùng câu "lần gần nhất" nên cả hai người đều kể chung chung; hỏi gợi ý sẵn ("có bị rải rác… hay không?", ví dụ "hiểu sai ý leader"); khi anh Tâm nói 10–15 phút và người thứ hai nói "có hôm bị bỏ lỡ" thì mình không hỏi tiếp lần đó là khi nào, chuyện gì xảy ra.
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?** Không nhắc AI hay take note AI. Xin phép ghi âm rõ ràng và hỏi tên. Mở bằng "kể mình nghe lần gần nhất bạn phải tìm lại một việc cần làm đã ghi", rồi hỏi tiếp lần đó: tìm ở đâu, có kịp hạn không, biết hạn từ khi nào. Hỏi lại người thứ hai về lần gần nhất bị lỡ daily stand up.
 
 ## 6. AI Support Log
 
@@ -266,6 +280,7 @@ Tình huống bắt đầu: đang bận (học, họp, di chuyển) thì phát s
 | Đinh Hoàng Phong | Chặng 3: chạy Whisper offline để chép lời bản ghi, rồi điền Interview Record (facts, diễn giải, các quan sát về cách hỏi) | Transcript tiếng Việt nhận sai nhiều chữ (ví dụ "lần lớn nhất" thay cho "lần gần nhất", tên kênh và tên team bị méo) | Đánh dấu [?] những chỗ không chắc, chỉ giữ quote rõ; Phong nghe lại bản ghi để sửa |
 | Đinh Hoàng Phong | Chặng 4: cập nhật README theo đề mới (6 phần), lưu transcript Whisper của Phong, điền dòng của Phong trong bảng gom insight từ Interview Record | Transcript máy có nhiều chữ sai; không tách được ai nói câu nào | Ghi chú rõ đầu file transcript; Phong nghe lại để sửa chữ nghe sai (không sửa ý) |
 | Đinh Hoàng Phong | Reflection: Phong tự trả lời ngắn cả 3 câu và tự chọn các điểm ở câu 2 trong danh sách quan sát từ bản ghi; AI chỉ viết lại cho gọn | Bản nháp đầu của Phong viết "giả thuyết là đúng", dễ thành kết luận validated | Đổi thành "phù hợp với giả thuyết" |
+| Trịnh Gia Huy | Chạy Whisper `large-v3` offline để chép lời 2 bản ghi của Huy; từ transcript, AI điền Interview Record của Huy, dòng của Huy trong bảng gom insight, phần 4.2–4.3 và nháp Reflection của Huy | Lượt chép đầu bỏ mất ~20 giây cuối bản ghi của Tâm (Whisper tự sinh ra một câu không có trong bản ghi) và làm vỡ câu ở 02:04–02:55 bản ghi 2; nhiều chữ nghe sai ("thách nốt", "mental beauty") | Cắt riêng các đoạn đó và chép lại; đánh dấu [?] những chỗ không chắc, ghi chú rõ đầu transcript. Huy nghe lại bản ghi để sửa chữ và tự viết lại Reflection theo ý mình |
 | | | | |
 
 ---
@@ -274,10 +289,10 @@ Tình huống bắt đầu: đang bận (học, họp, di chuyển) thì phát s
 
 - [x] Repo đúng tên `K5-Track1-Day17-GojoSatoru`
 - [x] TEAM.md đủ họ tên + mã học viên cả nhóm
-- [ ] README.md đủ 6 phần, có nội dung (còn thiếu: Insight Summary, Reflection)
-- [ ] Mỗi thành viên có `interview/<MãHV>-notes.md` (Phong ✅ · Huy ⏳)
-- [ ] Bản ghi `interview/<MãHV>-recording.*` hoặc `-recording-link.md`, mở được với GV/TA, không để công khai (Phong ✅ · Huy ⏳)
-- [ ] Mỗi bản ghi có `interview/<MãHV>-transcript.md` (Phong ✅ · Huy ⏳)
-- [ ] Người được phỏng vấn đã đồng ý ghi lại (Phong ✅ · Huy ⏳)
-- [ ] Insight Summary có bằng chứng nguyên văn, ghi rõ giả thuyết được ủng hộ / bác bỏ / chưa rõ
+- [x] README.md đủ 6 phần, có nội dung
+- [x] Mỗi thành viên có `interview/<MãHV>-notes.md` (Phong ✅ · Huy ✅)
+- [x] Bản ghi `interview/<MãHV>-recording.*` hoặc `-recording-link.md`, mở được với GV/TA, không để công khai (Phong ✅ · Huy ✅ 2 file `-recording-1.aac`, `-recording-2.aac`)
+- [x] Mỗi bản ghi có `interview/<MãHV>-transcript.md` (Phong ✅ · Huy ✅ `-transcript-1.md`, `-transcript-2.md`)
+- [ ] Người được phỏng vấn đã đồng ý ghi lại (Phong ✅ · Huy ⚠️ cả 2 bản ghi chỉ có câu xin phép phỏng vấn, chưa có câu xin phép ghi âm; Huy cần xác nhận)
+- [x] Insight Summary có bằng chứng nguyên văn, ghi rõ giả thuyết được ủng hộ / bác bỏ / chưa rõ
 - [ ] Mỗi thành viên dán link repo vào bài Lab Submission
