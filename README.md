@@ -240,6 +240,7 @@ Tình huống bắt đầu: đang bận (học, họp, di chuyển) thì phát s
 | Đinh Hoàng Phong | Dựng khung repo và template trống (Claude Code) | Không tạo nội dung bài. | n/a |
 | Đinh Hoàng Phong | Chặng 1: AI đặt câu hỏi gợi mở cho Bước 1 (Phong tự trả lời), sau đó soạn nháp Bước 2–6 và Parking lot theo yêu cầu của Phong, dựa trên actor, nhánh pain và workaround Phong đã chọn | AI ráp câu capability v2 và ghi nhầm "đã xác nhận" khi Phong chưa xác nhận | Đã sửa nhãn. Phong cần tự rà lại nháp Bước 2–6 trước khi đưa ra nhóm |
 | Đinh Hoàng Phong | Ghép nháp Chặng 1 của Phong và Huy vào README phần 2; soạn Conversation Guide v1 (phần 3) theo khung Chặng 2 | Nháp của Huy có JTBD chứa solution ("tự động gom… extension Google Calendar") và một evidence hỏi về phản ứng với thông báo (là solution) | Khi ghép đã bỏ phần solution khỏi JTBD và evidence. Nhóm cần tự rà lại guide trước khi phỏng vấn |
+| Đinh Hoàng Phong | Chặng 3: chạy Whisper offline để chép lời bản ghi, rồi điền Interview Record (facts, diễn giải, các quan sát về cách hỏi) | Transcript tiếng Việt nhận sai nhiều chữ (ví dụ "lần lớn nhất" thay cho "lần gần nhất", tên kênh và tên team bị méo) | Đánh dấu [?] những chỗ không chắc, chỉ giữ quote rõ; Phong nghe lại bản ghi để sửa |
 | | | | |
 
 ---
