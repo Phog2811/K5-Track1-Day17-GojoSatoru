@@ -136,7 +136,7 @@ Tình huống bắt đầu: đang bận (học, họp, di chuyển) thì phát s
 | 7 | Tự đặt "hạn giả" sớm hơn hạn thật 2–3 ngày | Không AI |
 | 8 | Bạn đồng hành: hai người nhắc và hỏi tiến độ của nhau | Không AI |
 
-## 3. Conversation Guide (v1, trước phỏng vấn: sẽ sửa sau Chặng 3)
+## 3. Conversation Guide (bản nhóm đã dùng để phỏng vấn)
 
 > Hỏi về **quá khứ**, hành vi cụ thể. Không hỏi "bạn có muốn / có dùng không". Không nhắc AI, app, danh sách việc, nhắc việc.
 
@@ -200,40 +200,63 @@ Tình huống bắt đầu: đang bận (học, họp, di chuyển) thì phát s
 - "Buổi sau mình có thể liên hệ bạn để hỏi thêm không? Bạn cho mình xin cách liên lạc nhé." *(cần cho lab ngày 19)*
 - Cảm ơn. **Không** giới thiệu solution, kể cả khi user hỏi "nhóm định làm gì?": trả lời "nhóm mình còn đang tìm hiểu".
 
-### 3.9 Tự rà soát (v1)
+### 3.9 Tự rà soát & phân công
 
 - [x] Không câu nào làm lộ solution (không nhắc AI, app, danh sách việc tự động, nhắc việc)
 - [x] Không câu nào hỏi ý kiến hoặc dự đoán tương lai
 - [x] Story opener neo vào "lần gần nhất"
 - [x] Ba câu hỏi chính nối với Big 3
 - [x] Có câu có thể làm giả thuyết yếu đi (Big 3 #2 và #3)
-- [ ] Interviewee đã qua recruitment check
-- [ ] Phân công:
+- [x] Phân công:
 
 | Interviewer | Phỏng vấn ai (người ngoài nhóm) |
 |---|---|
-| Đinh Hoàng Phong (04090) | … |
+| Đinh Hoàng Phong (04090) | Nguyễn Công Hoàn |
 | Trịnh Gia Huy (03924) | … |
 
-### Changelog: guide đã sửa gì sau phỏng vấn
+## 4. Insight Summary
 
-| Trước | Sau | Vì sao (trải nghiệm phỏng vấn nào dẫn tới) |
-|---|---|---|
-| | | |
+### 4.1 Bảng gom insight
 
-## 4. Practice Reflection
+> Cột "nói hoặc làm" chỉ ghi điều **đã xảy ra** (nguyên văn). Cột "hiểu" mới là suy đoán của nhóm.
+
+| Thành viên | Người dùng đã nói hoặc làm gì? (nguyên văn) | Nhóm hiểu điều đó nghĩa là gì? | Với giả thuyết A: ủng hộ / bác bỏ / chưa rõ |
+|---|---|---|---|
+| Đinh Hoàng Phong (phỏng vấn Nguyễn Công Hoàn) | Sáng nay phải tìm lại các task mentor giao tuần trước để chia cho team: "mình đã phải lục cả Discord, Zalo [?]…", rồi tổng hợp vào một sheet theo dõi [?]. Về một task chưa xong: "Mình cứ ghi vội ở đấy thôi". | Việc cần làm nằm rải rác ở nhiều kênh chat của **nhóm** chứ không phải ghi chú cá nhân. User tự gom lại thủ công. Hạn đã biết trước nhờ lịch họp cố định. | **Ủng hộ một phần:** có lục nhiều chỗ, nhưng chưa thấy việc bị trôi hay trễ. Không có tín hiệu cho C (biết hạn mà vẫn bắt đầu muộn). |
+| Trịnh Gia Huy (phỏng vấn …) | … | … | … |
+
+### 4.2 Đối chiếu với giả thuyết
+
+1. **Tình huống, hành vi, workaround nào lặp lại ở 2 người trở lên?** …
+2. **Giả thuyết nào có bằng chứng ủng hộ (gồm cả B, C)? Giả thuyết nào bị bác bỏ hoặc không ai nhắc tới?** …
+3. **Điều gì bất ngờ, nằm ngoài giả thuyết ban đầu?** …
+4. **Điều gì vẫn chỉ là giả định, cần hỏi thêm hoặc thử ở ngày 19?** …
+
+### 4.3 Insight Summary
+
+- **Insight 1:** … — *Bằng chứng:* "…"
+- **Insight 2:** … — *Bằng chứng:* "…"
+- **Insight 3:** … — *Bằng chứng:* "…"
+
+**Giả thuyết A của nhóm:** được ủng hộ / bị bác bỏ / chưa đủ bằng chứng. **Lý do:** …
+
+**Ẩn số còn lại:** …
+
+> Không kết luận "validated": nhóm mới có 2 cuộc phỏng vấn thực hành ngắn.
+
+## 5. Reflection
 
 ### Đinh Hoàng Phong — 04090
-1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?** …
-2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?** …
-3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?** …
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?** …
+2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?** …
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?** …
 
 ### Trịnh Gia Huy — 03924
-1. …
-2. …
-3. …
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?** …
+2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?** …
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?** …
 
-## 5. AI Support Log
+## 6. AI Support Log
 
 | Ai dùng | Dùng AI để làm gì | Điểm sai / hời hợt của AI | Nhóm đã tự sửa thế nào |
 |---|---|---|---|
@@ -241,17 +264,19 @@ Tình huống bắt đầu: đang bận (học, họp, di chuyển) thì phát s
 | Đinh Hoàng Phong | Chặng 1: AI đặt câu hỏi gợi mở cho Bước 1 (Phong tự trả lời), sau đó soạn nháp Bước 2–6 và Parking lot theo yêu cầu của Phong, dựa trên actor, nhánh pain và workaround Phong đã chọn | AI ráp câu capability v2 và ghi nhầm "đã xác nhận" khi Phong chưa xác nhận | Đã sửa nhãn. Phong cần tự rà lại nháp Bước 2–6 trước khi đưa ra nhóm |
 | Đinh Hoàng Phong | Ghép nháp Chặng 1 của Phong và Huy vào README phần 2; soạn Conversation Guide v1 (phần 3) theo khung Chặng 2 | Nháp của Huy có JTBD chứa solution ("tự động gom… extension Google Calendar") và một evidence hỏi về phản ứng với thông báo (là solution) | Khi ghép đã bỏ phần solution khỏi JTBD và evidence. Nhóm cần tự rà lại guide trước khi phỏng vấn |
 | Đinh Hoàng Phong | Chặng 3: chạy Whisper offline để chép lời bản ghi, rồi điền Interview Record (facts, diễn giải, các quan sát về cách hỏi) | Transcript tiếng Việt nhận sai nhiều chữ (ví dụ "lần lớn nhất" thay cho "lần gần nhất", tên kênh và tên team bị méo) | Đánh dấu [?] những chỗ không chắc, chỉ giữ quote rõ; Phong nghe lại bản ghi để sửa |
+| Đinh Hoàng Phong | Chặng 4: cập nhật README theo đề mới (6 phần), lưu transcript Whisper của Phong, điền dòng của Phong trong bảng gom insight từ Interview Record | Transcript máy có nhiều chữ sai; không tách được ai nói câu nào | Ghi chú rõ đầu file transcript; Phong nghe lại để sửa chữ nghe sai (không sửa ý) |
 | | | | |
 
 ---
 
 ## Checklist trước khi nộp (hạn 23:59 ngày 1/12)
 
-- [ ] Repo đúng tên `K5-Track1-Day17-GojoSatoru`
-- [ ] TEAM.md đủ họ tên + mã học viên cả nhóm
-- [ ] README.md đủ 5 phần
-- [ ] Mỗi thành viên có `interview/<MãHV>-notes.md` (lượt mình làm interviewer)
-- [ ] Bản ghi `interview/<MãHV>-recording.m4a|mp3|mp4` hoặc `interview/<MãHV>-recording-link.md`, mở được với GV/TA, không để công khai
-- [ ] Người được phỏng vấn đã đồng ý ghi lại
-- [ ] Conversation Guide không lộ solution và đã được sửa sau phỏng vấn
+- [x] Repo đúng tên `K5-Track1-Day17-GojoSatoru`
+- [x] TEAM.md đủ họ tên + mã học viên cả nhóm
+- [ ] README.md đủ 6 phần, có nội dung (còn thiếu: Insight Summary, Reflection)
+- [ ] Mỗi thành viên có `interview/<MãHV>-notes.md` (Phong ✅ · Huy ⏳)
+- [ ] Bản ghi `interview/<MãHV>-recording.*` hoặc `-recording-link.md`, mở được với GV/TA, không để công khai (Phong ✅ · Huy ⏳)
+- [ ] Mỗi bản ghi có `interview/<MãHV>-transcript.md` (Phong ✅ · Huy ⏳)
+- [ ] Người được phỏng vấn đã đồng ý ghi lại (Phong ✅ · Huy ⏳)
+- [ ] Insight Summary có bằng chứng nguyên văn, ghi rõ giả thuyết được ủng hộ / bác bỏ / chưa rõ
 - [ ] Mỗi thành viên dán link repo vào bài Lab Submission
