@@ -6,7 +6,19 @@ Danh sách thành viên: xem [TEAM.md](TEAM.md). Interview Record của từng n
 
 ## 1. Case đã chọn
 
-<Một trong 6 case, hoặc use case làn mở. Mô tả 2–3 câu: bối cảnh, ai là user.>
+**Case 5: Ghi chú, gom việc từ ghi chú** (solution directive được giao, chưa phải problem)
+
+Trong app ghi chú, người dùng ghi nhanh bằng chữ, ảnh chụp hoặc tin nhắn thoại. Mỗi tối, AI đọc các ghi chú mới trong ngày để: 1. tìm những câu có dạng việc cần làm, 2. đoán hạn chót nếu ghi chú có nhắc ngày giờ, 3. gom thành danh sách việc cần làm xếp theo hạn, 4. đặt nhắc việc cho từng mục.
+
+| Thành phần | Solution đã mô tả |
+|---|---|
+| Trigger | Mỗi tối, tự chạy |
+| Input | Ghi chú chữ, ảnh chụp, tin nhắn thoại trong ngày |
+| AI action | Nhận ra việc cần làm và đoán hạn |
+| Output | Danh sách việc có hạn, kèm nhắc việc |
+| User control | Người dùng sửa, xoá hoặc bỏ nhắc từng mục |
+
+**Người phù hợp để phỏng vấn:** trong bảy ngày gần đây đã ghi lại một việc cần làm (bằng ghi chú, ảnh chụp hoặc tin nhắn tự gửi) rồi sau đó phải tìm lại.
 
 ## 2. Problem Hypothesis Brief (kết quả Chặng 1)
 
