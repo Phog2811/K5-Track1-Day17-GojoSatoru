@@ -247,9 +247,9 @@ Tình huống bắt đầu: đang bận (học, họp, di chuyển) thì phát s
 ## 5. Reflection
 
 ### Đinh Hoàng Phong — 04090
-1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?** …
-2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?** …
-3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?** …
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?** Mình không bất ngờ khi Hoàn phải lục lại task trong Discord, Zalo, vì chính mình cũng thường làm vậy. Mình thấy mỗi người có cách ghi và tìm lại việc khác nhau, nhưng vẫn có một số người làm giống nhau, và điều đó phù hợp với giả thuyết của nhóm.
+2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?** Câu "Kể mình nghe về lần gần nhất bạn phải tìm lại một việc cần làm…" giúp Hoàn kể ngay chuyện xảy ra sáng nay. Chỗ mình làm chưa tốt: không hỏi tiếp hậu quả và chi phí (lục mất bao lâu, có task nào bị sót không); bình luận "khá là chi tiết" thay vì hỏi tiếp; xin phép ghi âm nhưng vào thẳng câu hỏi mà không đợi Hoàn trả lời.
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?** Nếu phỏng vấn lại, mình sẽ hỏi lại Hoàn lâu hơn và thêm vài câu về thói quen ghi và tìm lại việc của Hoàn.
 
 ### Trịnh Gia Huy — 03924
 1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?** …
@@ -265,6 +265,7 @@ Tình huống bắt đầu: đang bận (học, họp, di chuyển) thì phát s
 | Đinh Hoàng Phong | Ghép nháp Chặng 1 của Phong và Huy vào README phần 2; soạn Conversation Guide v1 (phần 3) theo khung Chặng 2 | Nháp của Huy có JTBD chứa solution ("tự động gom… extension Google Calendar") và một evidence hỏi về phản ứng với thông báo (là solution) | Khi ghép đã bỏ phần solution khỏi JTBD và evidence. Nhóm cần tự rà lại guide trước khi phỏng vấn |
 | Đinh Hoàng Phong | Chặng 3: chạy Whisper offline để chép lời bản ghi, rồi điền Interview Record (facts, diễn giải, các quan sát về cách hỏi) | Transcript tiếng Việt nhận sai nhiều chữ (ví dụ "lần lớn nhất" thay cho "lần gần nhất", tên kênh và tên team bị méo) | Đánh dấu [?] những chỗ không chắc, chỉ giữ quote rõ; Phong nghe lại bản ghi để sửa |
 | Đinh Hoàng Phong | Chặng 4: cập nhật README theo đề mới (6 phần), lưu transcript Whisper của Phong, điền dòng của Phong trong bảng gom insight từ Interview Record | Transcript máy có nhiều chữ sai; không tách được ai nói câu nào | Ghi chú rõ đầu file transcript; Phong nghe lại để sửa chữ nghe sai (không sửa ý) |
+| Đinh Hoàng Phong | Reflection: Phong tự trả lời ngắn cả 3 câu và tự chọn các điểm ở câu 2 trong danh sách quan sát từ bản ghi; AI chỉ viết lại cho gọn | Bản nháp đầu của Phong viết "giả thuyết là đúng", dễ thành kết luận validated | Đổi thành "phù hợp với giả thuyết" |
 | | | | |
 
 ---
